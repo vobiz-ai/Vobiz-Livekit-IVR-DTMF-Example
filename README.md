@@ -1,6 +1,6 @@
-# 02 — IVR (DTMF) Agent
+# Vobiz + LiveKit — IVR (DTMF) Agent
 
-Demonstrates a **multi-level IVR menu** that accepts both **DTMF key presses** and **spoken responses**. The agent also supports **sending DTMF tones upstream** to navigate carrier IVR systems on behalf of the caller.
+A runnable Python example that builds a **multi-level IVR phone menu** with [LiveKit Agents](https://docs.livekit.io/agents/) over [Vobiz](https://vobiz.ai) SIP trunking: callers navigate by **DTMF key press** or by **speaking**, and the agent can also **send DTMF tones upstream** to work through a carrier's own IVR on the caller's behalf.
 
 ---
 
@@ -201,3 +201,22 @@ MAIN_MENU = (
 - [LiveKit DTMF](https://docs.livekit.io/telephony/features/dtmf/)
 - [SipDTMF reference](https://docs.livekit.io/reference/python/livekit/rtc/)
 - [publish_dtmf](https://docs.livekit.io/reference/python/livekit/rtc/#livekit.rtc.LocalParticipant.publish_dtmf)
+
+---
+
+## Built by Team Vobiz
+
+[Vobiz](https://vobiz.ai) is a programmable voice & SIP-trunking platform for
+voice APIs, SIP trunking, and AI voice agents. This repository is built and
+maintained by the Vobiz team.
+
+**Maintainer:** Piyush Sahoo — [piyush@vobiz.ai](mailto:piyush@vobiz.ai) · [LinkedIn](https://www.linkedin.com/in/piyush-s713/)
+
+Questions, or want to talk through an integration? Open an issue on this repo,
+or reach out directly at [piyush@vobiz.ai](mailto:piyush@vobiz.ai).
+
+**Useful links:** [Docs](https://docs.vobiz.ai) · [API reference](https://docs.vobiz.ai/api-reference) · [Sign up](https://vobiz.ai)
+
+## License
+
+[MIT](./LICENSE) © Vobiz

@@ -22,7 +22,7 @@ AGENT_NAME = "ivr-agent"
 
 async def main():
     parser = argparse.ArgumentParser(description=f"Place an outbound call via {AGENT_NAME}")
-    parser.add_argument("--to", required=True, help="E.164 phone number, e.g. +918939894913")
+    parser.add_argument("--to", required=True, help="E.164 phone number, e.g. +15550003333")
     args = parser.parse_args()
 
     phone = args.to.strip()
