@@ -2,7 +2,7 @@
 make_call.py — Dispatch an outbound call to this agent
 =======================================================
 Usage:
-    python make_call.py --to +91XXXXXXXXXX
+    python make_call.py --to +15550003333
 
 Requires .env with LIVEKIT_URL, LIVEKIT_API_KEY, LIVEKIT_API_SECRET
 """
