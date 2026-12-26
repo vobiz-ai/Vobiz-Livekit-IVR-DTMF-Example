@@ -167,5 +167,3 @@ def on_dtmf(dtmf: rtc.SipDTMF):
 ## License
 
 [MIT](./LICENSE) © Vobiz
-
-**Maintainer:** Piyush Sahoo · [LinkedIn](https://www.linkedin.com/in/piyush-s713/)
