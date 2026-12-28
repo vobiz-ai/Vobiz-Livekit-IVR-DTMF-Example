@@ -41,8 +41,8 @@ No tunnel or public URL is needed: the worker connects out to LiveKit.
 ### 1. Clone the repo
 
 ```bash
-git clone https://github.com/vobiz-ai/Vobiz-Livekit-IVR-DTMF-Example.git
-cd Vobiz-Livekit-IVR-DTMF-Example
+git clone https://github.com/vobiz-ai/vobiz-livekit-ivr-dtmf.git
+cd vobiz-livekit-ivr-dtmf
 ```
 
 ### 2. Install the dependencies
@@ -153,14 +153,14 @@ def on_dtmf(dtmf: rtc.SipDTMF):
 
 - [Docs page for this example](https://www.vobiz.ai/docs/examples/vobiz-livekit-ivr-dtmf-example)
 - [Reference](./REFERENCE.md): the full call flow, file layout, endpoints and customization notes
-- [Multi-level IVR menu with VobizXML and Python](https://github.com/vobiz-ai/Vobiz-IVR-XML-Python): the same kind of menu built with VobizXML, no AI.
-- [LiveKit call transfer: send callers to staff](https://github.com/vobiz-ai/Vobiz-Livekit-Call-Transfer-Example): send callers from the menu to a person.
-- [LiveKit all-in-one voice agent for Vobiz](https://github.com/vobiz-ai/Livekit-Vobiz-All-feature-Example): DTMF, transfers, handoffs and AMD in one agent.
+- [Multi-level IVR menu with VobizXML and Python](https://github.com/vobiz-ai/vobiz-xml-ivr): the same kind of menu built with VobizXML, no AI.
+- [LiveKit call transfer: send callers to staff](https://github.com/vobiz-ai/vobiz-livekit-call-transfer): send callers from the menu to a person.
+- [LiveKit all-in-one voice agent for Vobiz](https://github.com/vobiz-ai/vobiz-livekit-all-features): DTMF, transfers, handoffs and AMD in one agent.
 - [LiveKit and Vobiz: real-time AI calls on SIP](https://www.vobiz.ai/docs/integrations/livekit): set up the Vobiz and LiveKit trunks.
 
 ## Support
 
-- **A problem with this example:** [open an issue](https://github.com/vobiz-ai/Vobiz-Livekit-IVR-DTMF-Example/issues).
+- **A problem with this example:** [open an issue](https://github.com/vobiz-ai/vobiz-livekit-ivr-dtmf/issues).
 - **Your account, your numbers or a live call:** in the [Vobiz Console](https://console.vobiz.ai), click **Support** > **Submit a Ticket**. Include the call UUID and the time of the call. Never share your Auth Token.
 - **Platform status:** [status.vobiz.ai](https://status.vobiz.ai)
 
